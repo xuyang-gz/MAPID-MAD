@@ -1,0 +1,31 @@
+{
+  "source_dataset": "data/bigcodebench/full_easy20_seed42_v0.1.4.jsonl",
+  "target_dataset": "data/bigcodebench/full_easy20_seed42_clean_v0.1.4.jsonl",
+  "replaced": {
+    "BigCodeBench/686": "BigCodeBench/737",
+    "BigCodeBench/546": "BigCodeBench/738"
+  },
+  "count": 20,
+  "task_ids": [
+    "BigCodeBench/737",
+    "BigCodeBench/818",
+    "BigCodeBench/789",
+    "BigCodeBench/667",
+    "BigCodeBench/706",
+    "BigCodeBench/359",
+    "BigCodeBench/703",
+    "BigCodeBench/240",
+    "BigCodeBench/751",
+    "BigCodeBench/700",
+    "BigCodeBench/672",
+    "BigCodeBench/688",
+    "BigCodeBench/681",
+    "BigCodeBench/745",
+    "BigCodeBench/1107",
+    "BigCodeBench/738",
+    "BigCodeBench/695",
+    "BigCodeBench/669",
+    "BigCodeBench/735",
+    "BigCodeBench/682"
+  ]
+}
